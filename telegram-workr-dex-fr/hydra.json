@@ -1,0 +1,11 @@
+{
+  "capitalSettings": {
+    "maxFlashLoanAmount": "50000",
+    "slippageTolerance": "0.50",
+    "minProfitThreshold": "10",
+    "bribePercent": "30"
+  },
+  "executionLogs": [],
+  "userSubscriptions": [],
+  "_logIdCounter": 0
+}
